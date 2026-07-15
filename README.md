@@ -1,11 +1,11 @@
-# Learner Management System
+# Learner Registration System
 
 ## Project Description
-A simple Learner Management System built using PHP and MySQL. 
+A simple Learner Registration System built using PHP and MySQL. 
 The system allows users to add, view, edit and delete learner information.
 
 ## Features
-- Add learners
+- Register learners
 - View learners
 - Edit learner details
 - Delete learners
@@ -24,7 +24,7 @@ The system allows users to add, view, edit and delete learner information.
 1. Open phpMyAdmin
 2. Create a database called:
 
-learner_management
+learner_registration
 
 3. Import the learners.sql file
 
@@ -38,7 +38,7 @@ htdocs
 3. Start Apache and MySQL
 4. Open your browser:
 
-localhost/learner-management-system
+localhost/LearnerRegistrationSystem
 
 ## Author
 
